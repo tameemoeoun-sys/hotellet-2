@@ -29,3 +29,24 @@ Jag sparar status som text i filen så man kan läsa filen manuellt och förstå
 Jag skriver alltid ut felmeddelanden om något går fel så användaren vet vad som hände.  
 Jag delar upp koden i olika metoder för visa, boka, checka ut osv. så att koden blir lättare att läsa och ändra senare.  
 
+
+Console.Write("Ange gästens namn: "); // ber om gästens namn
+                    string namn = Console.ReadLine(); // läser in det 
+                    if (string.IsNullOrEmpty(namn)) // detta är för att bara kolla om namnet är tomt 
+                    {
+                        Console.WriteLine("Ogiltigt namn."); // så skriver den ut så
+                        return;
+                    }
+
+när det gäller denna stycket alltså spesefikt (                    if (string.IsNullOrEmpty(namn)) // detta är för att bara kolla om namnet är tomt 
+                    {
+                        Console.WriteLine("Ogiltigt namn."); // så skriver den ut så
+                        return;
+                    }) så menar jag ifall man har råkat att bara trycka enter alltså inte gav ett namn så programmet skriva ut ogiltigt namn annars inget mer, man behövde inte ha den med men det blir bättre tänkte jag så att man när man väl bokar in en gäst så bokar man då en verkligen en namn alltså att namnet finnas annrs om jag skriver inget och gå vidare utan den så kommer den boka ett rum för ingen namn då. 
+
+Och detta har jag använt mig av --> foreach (Room r in rooms) // går igenom alla rum  varje gång jag börjar en ny metod när det gäller att boka, avboka osv den här var väldigt viktig så att den chackar rummen och sedan vidare i coden ser man om rummet alltså är upptaget eller inte, oftast har jag påbörjat alltså inte riktigt börjat med det men menar efter man har ställt frågan tex ange gästens namn osv, men den har jag använt miga va också så att det blir rätt. 
+
+if (r.Roomnummer == nummer) sedan har jag den efter åt ocskå så att det blir rätt, annars om rummet inte finns och man kör programmet utan if (r.Roomnummer == nummer) så kommer det blir fel ( den kommer inte äns köras utan den men om! den körs).
+
+if (r.Status != RoomStatus.Otillgängligt) och även den har jag använt för att kolla tex om rummet/gästen finns ellr inte alttså Om rummets status inte är lika med Otillgängligt, d.vs att den ser om rummet är upptaget ellr tillgänlig. 
+                    
