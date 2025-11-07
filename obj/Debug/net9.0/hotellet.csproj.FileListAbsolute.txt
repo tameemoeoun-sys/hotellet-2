@@ -1,0 +1,14 @@
+/Users/tameemoeoun/repos/hotellet/bin/Debug/net9.0/hotellet
+/Users/tameemoeoun/repos/hotellet/bin/Debug/net9.0/hotellet.deps.json
+/Users/tameemoeoun/repos/hotellet/bin/Debug/net9.0/hotellet.runtimeconfig.json
+/Users/tameemoeoun/repos/hotellet/bin/Debug/net9.0/hotellet.dll
+/Users/tameemoeoun/repos/hotellet/bin/Debug/net9.0/hotellet.pdb
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.AssemblyInfoInputs.cache
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.AssemblyInfo.cs
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.csproj.CoreCompileInputs.cache
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.dll
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/refint/hotellet.dll
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.pdb
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/hotellet.genruntimeconfig.cache
+/Users/tameemoeoun/repos/hotellet/obj/Debug/net9.0/ref/hotellet.dll

@@ -1,0 +1,5 @@
+17;Upptaget;Ali
+18;Ledigt;
+19;Upptaget;Lucas
+20;Ledigt;
+21;Upptaget;Ridvan
