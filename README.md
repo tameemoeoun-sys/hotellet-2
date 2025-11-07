@@ -7,10 +7,15 @@ och allt info sparas i filen room.txt så man inte tappar något när man stäng
 
 
 
-Jag gjorde en enum som du nämnde att man bör göra, för RoomStatus för att ett rum bara ska kunna vara Ledigt, Upptaget eller Otillgängligt. Då minskar risken att jag skriver fel det blev enklare genom det mindre fel då själva data förstår änklare.  
+Jag gjorde en enum som du nämnde att man bör göra, för RoomStatus för att ett rum bara ska kunna vara Ledigt, Upptaget eller Otillgängligt. Då minskar risken att jag skriver fel det blev enklare genom det mindre fel då själva data förstår enklare.  
 Och gjorde en Room-klass för att samla nummer, gäst och status på ett ställe så det blir lättare att hålla koll på rummen.  
+
+Men från hela början har jag planerat alltså hur jag bör börja och sendan började jag men jag la tid en i taget för marje metod det blev enklare och även medans jag codar har jag plaserat allt i ordning också så är det tydligar vilken till vad osv. 
+
 Även använder en lista med alla rum för att lätt kunna gå igenom dem när jag vill visa, boka eller checka ut.  
-Jag sparar direkt efter ändring för att jag inte vill tappa information om programmet stängs.  
+Jag sparar direkt efter ändring för att jag inte vill tappa information om programmet stängs så att allting sparas.
+
+
 Och la in exempelrum om filen saknas så att programmet funkar direkt utan att behöva skapa filen själv.  
 Använder TryParse för rumsnummer så att programmet inte kraschar om någon skriver fel.  
 Jag kollar alltid status innan bokning eller utcheckning för att undvika konstiga fel, t.ex. boka ett redan upptaget rum.  
